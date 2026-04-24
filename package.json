@@ -1,6 +1,7 @@
 {
   "name": "new-main",
   "version": "1.0.0",
+  "type": "module",  
   "cache": "npm",
   "description": "",
   "main": "index.js",
@@ -9,9 +10,6 @@
     "test": "jest",
     "lint": "eslint ."
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "body-parser": "^2.2.2",
     "express": "^5.2.1"
